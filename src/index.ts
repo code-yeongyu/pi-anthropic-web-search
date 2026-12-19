@@ -3,7 +3,7 @@ import type { ExtensionAPI, ExtensionContext } from "@earendil-works/pi-coding-a
 
 type ToolDefinition = Record<string, unknown>;
 type AnthropicWebSearchModel = {
-	api: Api | string;
+	api: Api;
 	provider?: string;
 	baseUrl?: string;
 	compat?: unknown;

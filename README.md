@@ -53,7 +53,7 @@ After installation, restart pi or run `/reload` inside an interactive session.
 ```bash
 bun install
 bun run check
-bun test
+bun run test
 pi -e ./src/index.ts
 ```
 
@@ -64,7 +64,7 @@ npm ci
 npm test
 ```
 
-The test suite uses vitest. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes. Development targets Bun 1.5.0.
+Use Bun 1.5.0 for development. `bun run check` runs TypeScript 7.1.2 (`tsc --noEmit`), Bun's built-in lint and format checks, and their policy fixtures. `bun run test` runs Vitest, not Bun's test runner. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes.
 
 ## Origin
 

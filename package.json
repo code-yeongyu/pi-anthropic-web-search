@@ -42,7 +42,8 @@
 		"typecheck": "tsc --noEmit",
 		"lint": "bun lint --no-script --deny-warnings src test vitest.config.ts && bun fmt --no-script --check src test vitest.config.ts",
 		"lint:fix": "bun lint --no-script --fix src test vitest.config.ts && bun fmt --no-script src test vitest.config.ts",
-		"check": "tsc --noEmit && bun run lint"
+		"test:lint": "bun run test/lint-policy.ts",
+		"check": "tsc --noEmit && bun run lint && bun run test:lint"
 	},
 	"peerDependencies": {
 		"@earendil-works/pi-ai": "*",

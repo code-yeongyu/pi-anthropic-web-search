@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- CI and the development docs use Bun 1.4.4 (was 1.4.2).
+- Use Bun 1.5.0's built-in lint and format commands in development and CI. Check the lint policy with regression fixtures.
+- Use stable TypeScript 7.1.2 (`tsc`) instead of the native preview. Refresh the development locks for Vitest 5.1.2 and pi 1.10.0.
 
 ## [0.1.1] - 2026-09-24
 
