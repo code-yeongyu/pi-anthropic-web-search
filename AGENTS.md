@@ -8,7 +8,7 @@ Anthropic native web search extension for the pi coding agent.
 - `npm ci` - install from `package-lock.json` (npm consumer / CI smoke)
 - `bun test` / `npm test` - run vitest tests
 - `bun run typecheck` - run tsc with strict TypeScript settings
-- `bun run check` - run typecheck and Biome
+- `bun run check` - run typecheck and Bun lint/fmt
 
 ## Conventions
 
