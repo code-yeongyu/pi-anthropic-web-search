@@ -1,5 +1,6 @@
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { afterEach, describe, expect, it, vi } from "vitest";
+
 import anthropicWebSearchExtension, {
 	ANTHROPIC_WEB_SEARCH_SECTION,
 	addAnthropicWebSearchToPayload,
@@ -37,8 +38,8 @@ describe("anthropic-web-search builtin extension", () => {
 		) => Promise<void> | void;
 
 		let sessionStartHandler: SessionStartHandler | undefined;
-		const setStatus = vi.fn();
-		const setWidget = vi.fn();
+		const setStatus = vi.fn<TestUi["setStatus"]>();
+		const setWidget = vi.fn<TestUi["setWidget"]>();
 		const pi = {
 			on(eventName: string, handler: unknown) {
 				if (eventName === "session_start") {
